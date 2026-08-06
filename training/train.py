@@ -1,3 +1,4 @@
+# training
 from data_loader import load_data, DATASET_PATH
 from model import build_model
 from visualize import (
