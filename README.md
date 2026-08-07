@@ -170,7 +170,7 @@ The following features will be added in future updates:
 
 ---
 
-## 👨‍💻 AuthorS
+## 👨‍💻 Authors
 
 1) Surya Pratap Singh
 2) Sanyam Upadhyay 
