@@ -173,7 +173,7 @@ The following features will be added in future updates:
 ## 👨‍💻 AuthorS
 
 1) Surya Pratap Singh
-2) Sanyam Upadhyay
+2) Sanyam Upadhyay 
 3) Adit Kumar Mishra
 
 B.Tech Information Technology
